@@ -1,173 +1,73 @@
-# Inventory Management Data Analysis Project
-# Project Overview
-This project demonstrates an end-to-end inventory data analysis workflow using MySQL, Excel, and Power BI. The goal was to simulate a real business scenario where inventory managers need to monitor stock movement, track product performance, and identify potential stock shortages.
-The project focuses on transforming raw inventory data into actionable insights through data cleaning, analysis, and dashboard reporting.
+# Inventory Management & Stock Risk Analysis
 
-#        Tools Used:
-MySQL: Data cleaning and analytical queries.
+**MySQL | Microsoft Excel | Power BI | Inventory Analytics**
 
-Excel: Inventory management system and KPI dashboard.
+An end-to-end portfolio project that demonstrates how inventory data can be transformed into actionable reporting for retail and supply chain decision-making.
 
-Power BI: Interactive data visualisation and business insights.
+## Dashboard preview
 
-This project reflects a typical workflow used by data analysts in supply chain and retail environments.
+![Power BI inventory overview](PowerBi%20OverView.jpg)
 
-#      Business Problem
-Inventory management is critical for businesses that rely on product availability. Poor inventory tracking can result in:
+![Excel inventory management system](Excel%20System.jpg)
 
-Overstocking, which increases storage costs.
+## Business problem
 
-Stock shortages, which lead to lost sales.
+Inventory managers need to identify stock shortages, prioritise replenishment, monitor slow-moving stock and understand where inventory value is concentrated. This project simulates that workflow with a database, spreadsheet management system and interactive reporting.
 
-Lack of visibility into product performance.
+## Analytical workflow
 
-# The objective of this project was to build a system capable of:
-Tracking stock movement (Stock In / Stock Out).
+| Stage | Tools | Outputs |
+| --- | --- | --- |
+| Data preparation and validation | MySQL | Table schema, import checks, missing-field checks |
+| Inventory management | Excel | Stock-in/out tracking, balances, reorder alerts, KPI dashboard |
+| Business intelligence | Power BI | Inventory overview and operational detail |
 
-Calculating real-time inventory balance.
+## Metrics and analytical techniques
 
-Identifying products that require restocking.
+- **Stock:** total quantity, inventory value, reorder requirements and stock risk.
+- **Product performance:** sales volume, turnover, top products and slow-moving high-value stock.
+- **Supplier and category analysis:** product counts, inventory value and turnover by category.
+- **Excel:** SUMIF, COUNTIF, INDEX/MATCH and conditional formatting.
+- **SQL:** aggregations, GROUP BY, threshold filtering, date functions and a reporting view.
 
-Highlighting top-selling products.
+## Business recommendations
 
-Providing decision-making insights through dashboards.
+- Prioritise replenishment where stock quantity is below the reorder level.
+- Review low-turnover, high-value inventory before committing additional purchasing budget.
+- Investigate negative balances and missing critical fields before relying on reports.
+- Monitor supplier and category concentration alongside inventory availability.
 
-Data Workflow
-The project followed a structured data analysis workflow:
+These are decision-support recommendations, not measured business outcomes.
 
-# 1   Data Preparation (MySQL)
-Raw inventory data was imported into MySQL for cleaning and preparation.
+## Project files
 
-Key steps included:
+| File | Description |
+| --- | --- |
+| [inventory_management.sql](inventory_management.sql) | MySQL schema, validation queries, KPIs, risk analysis and reporting view |
+| [inventory_management_project.xlsm](inventory_management_project.xlsm) | Macro-enabled Excel inventory management system |
+| [Inventory Analysis.pbix](Inventory%20Analysis.pbix) | Power BI report |
+| [Excel demonstration](Excel%20demo.mp4) | Spreadsheet workflow video |
+| [MySQL demonstration](MySql%20Demo.mp4) | SQL workflow video |
+| [Power BI operational detail](PowerBi%20operation%20table.jpg) | Detailed report preview |
 
-Removing duplicates
+## How to explore
 
-Standardising product naming
+1. Review the screenshots and demonstration videos directly in the repository.
+2. Download the Excel workbook and Power BI report to inspect them in compatible desktop applications. Only enable macros after reviewing and trusting the file.
+3. Read the SQL script in MySQL Workbench. The script creates a database and table; use a separate test environment and import an appropriate inventory dataset before executing analytical queries.
 
-Validating product codes
+## Limitations
 
-Structuring tables for analysis
+- A standalone raw inventory dataset is not included in the repository root.
+- The SQL expiry-risk query uses a fixed reference date of 2025-01-01; update the date for a new reporting period.
+- The SQL product count counts rows; confirm that each row represents one product before interpreting it as a distinct product count.
+- Duplicate removal and full data-cleaning history are not documented in the supplied SQL script.
+- This is a portfolio simulation, not a live inventory deployment.
 
-Preparing aggregated metrics for reporting
+## Author
 
-SQL queries were used to generate analytical datasets used in dashboards.
+**Jerry Patrick — Data Analyst**
 
-# 2️   Inventory Management System (Excel)
-Excel was used to build a functional Inventory Management System capable of tracking product movement.
+[GitHub portfolio](https://github.com/Nze-Jerry) · Excel · MySQL · Power BI
 
-Features implemented:
-
-Stock in the table for recording purchases.
-
-Stock Out table for recording sales.
-
-Automatic calculation of inventory balance.
-
-Reorder alert system for low stock items.
-
-KPI dashboard summarising inventory performance.
-
-Key Metrics Displayed:
-Total Products
-
-Total Inventory Units
-
-Items to Reorder
-
-Out of Stock / Negative Stock
-
-Top Selling Product
-
-Excel formulas used include:
-SUMIF
-
-COUNTIF
-
-INDEX + MATCH
-
-Conditional formatting for stock alerts.
-
-This system simulates a simplified inventory tracking tool used in small businesses.
-
-# 3️    Data Visualisation (Power BI)
-Power BI dashboards were created to analyse inventory patterns and support decision-making.
-
-Visualisations include:
-
-Inventory distribution by product category
-
-Top-selling products
-
-Stock movement trends
-
-Inventory status indicators
-
-Product performance comparison
-
-These dashboards transform raw inventory data into clear, actionable insights for business stakeholders.
-
-# Key Insights from the Analysis
-Several business insights were identified during analysis:
-
-Inventory Risk Monitoring.
-
-The dashboard identifies products with low stock or negative stock levels, allowing managers to take proactive restocking actions.
-
-Top Selling Products
-
-High-demand products were identified through sales aggregation, helping businesses prioritise purchasing and stocking decisions.
-
-Overstock vs Stock Shortage
-
-The analysis highlights products with excessive inventory versus those at risk of stock-outs.
-
-Inventory Visibility
-
-The system provides a centralised view of inventory activity, improving operational awareness.
-
-# 4     Project Files
-Folder	Description
-
-Data:	Inventory dataset used for analysis
-
-SQL:	MySQL queries used for cleaning and analysis
-
-Excel Dashboard:	Excel inventory management system
-
-Powerbi_dashboard:	Power BI dashboard files
-
-images	Dashboard screenshots and workflow visuals
-
-Demonstration
-
-Excel Inventory Dashboard Demo
-(Video included in repository)
-
-Power BI Dashboard
-(Screenshots included in repository)
-
-Skills Demonstrated:   
-This project demonstrates several key data analytics skills:
-
-Data cleaning using SQL
-
-Business metric calculation
-
-Dashboard design
-
-Inventory performance analysis
-
-KPI reporting
-
-Data storytelling
-
-Conclusion:
-This project simulates a real-world inventory analysis workflow by integrating database querying, spreadsheet modelling, and business intelligence visualisation.
-
-It demonstrates how data analysts can transform operational data into insights that support inventory planning, stock optimisation, and business decision-making.
-
-Author
-Jerry Patrick
-Data Analyst
-
-# Skills: Excel | SQL | Power BI 
+See [LICENSE](LICENSE) for the repository's existing license.

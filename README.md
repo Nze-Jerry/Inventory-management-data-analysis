@@ -2,7 +2,9 @@
 
 **MySQL | Microsoft Excel | Power BI | Inventory Analytics**
 
-An end-to-end portfolio project that demonstrates how inventory data can be transformed into actionable reporting for retail and supply chain decision-making.
+Which items need replenishment first? I combined MySQL stock checks, an Excel inventory workbook and a Power BI report to flag shortages and expiry risks.
+
+[SQL script](inventory_management.sql) · [Excel workbook](inventory_management_project.xlsm) · [Power BI report](Inventory%20Analysis.pbix)
 
 ## Dashboard preview
 
